@@ -1,5 +1,7 @@
-# Retail-Customer-Analytics-RFM-Churn (Ikea)
+# Retail-Customer-Analytics-RFM-Churn 
 End-to-end retail customer analytics project for RFM segmentation, churn analysis, revenue analysis and generate actionable customer retention insights.
+
+"IKEA-inspired theme for presentation only. Data: UCI Online Retail II. Not affiliated with IKEA."
 
 **Techstack**
 - SQL Server (SSMS): Data extraction, cleaning, transformation and duplicate removal.
